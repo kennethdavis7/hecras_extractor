@@ -1,0 +1,20 @@
+hec_ras_version: "7.0.2"
+
+max_workers: 2
+cores_per_worker: 2
+
+jobs:
+  - model: Wollombi
+    event: April_2015_DWE
+    project_path: models/Wollombi
+    plan_number: "01"
+
+  - model: Wollombi
+    event: April_2015_SWE
+    project_path: models/Wollombi
+    plan_number: "02"
+
+  - model: Burnett
+    event: Feb_March_2022_SWE
+    project_path: models/Burnett
+    plan_number: "01"

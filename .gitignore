@@ -1,0 +1,10 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# HEC-RAS projects and generated data
+models/
+simulations/
+dataset/
